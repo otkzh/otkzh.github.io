@@ -255,7 +255,7 @@ const upcomingEvents = getUpcomingEvents()
             </header>
             <div class="apps-list">
               <article class="app-entry">
-                <div class="app-mark" aria-hidden="true">＋</div>
+                <svg class="app-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10V5.5A1.5 1.5 0 0 1 5.5 4H10M22 4h4.5A1.5 1.5 0 0 1 28 5.5V10M28 22v4.5a1.5 1.5 0 0 1-1.5 1.5H22M10 28H5.5A1.5 1.5 0 0 1 4 26.5V22"/><path d="M16 21s-4.8-4.3-4.8-8a4.8 4.8 0 0 1 9.6 0c0 3.7-4.8 8-4.8 8Z"/><circle cx="16" cy="13" r="1.6"/><path d="M10.5 24.5c1.8-1.2 3.6 1.2 5.5 0s3.7-1.2 5.5 0"/></svg>
                 <p class="app-category">01 / MAP</p>
                 <h3>Map Capture</h3>
                 <p>地図にメモや手書きを添えて、画像に保存。現在地や気になった場所を、ひと目で伝えられます。</p>
@@ -264,7 +264,7 @@ const upcomingEvents = getUpcomingEvents()
                 <a class="app-article-link" href="/fragments/map-capture-field-notes/">仕組みを読む <span aria-hidden="true">→</span></a>
               </article>
               <article class="app-entry">
-                <div class="app-mark" aria-hidden="true">〜</div>
+                <svg class="app-mark" viewBox="0 0 32 32" aria-hidden="true"><g transform="rotate(-18 17 17.5)"><rect x="12" y="8.5" width="10" height="18" rx="2"/><path d="M15.5 23.5h3"/></g><path d="M4.6 13A12 12 0 0 1 11.8 4.5"/><path d="M9.3 3.3 11.8 4.5l-1.4 2.6"/><path d="M26 14q1.8 2.5 0 5M28.8 12q3 4.5 0 9"/></svg>
                 <p class="app-category">02 / MOTION</p>
                 <h3>Gyro Beat</h3>
                 <p>スマホを傾けるとテンポと音程が変わり、振ると打楽器の音。動きで演奏する、小さな電子楽器です。</p>
@@ -273,7 +273,7 @@ const upcomingEvents = getUpcomingEvents()
                 <a class="app-article-link" href="/fragments/gyro-beat-motion-instrument/">仕組みを読む <span aria-hidden="true">→</span></a>
               </article>
               <article class="app-entry">
-                <div class="app-mark" aria-hidden="true">◎</div>
+                <svg class="app-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.6"/><circle cx="16" cy="16" r="7"/><path d="M16 4.5a11.5 11.5 0 0 1 11.2 9M27.2 18.6A11.5 11.5 0 0 1 18 27.3M13.4 27.2A11.5 11.5 0 0 1 4.6 18M5 12.6A11.5 11.5 0 0 1 11.2 5.6"/><circle cx="27.6" cy="6" r=".9" fill="currentColor" stroke="none"/><circle cx="4.2" cy="27.2" r=".9" fill="currentColor" stroke="none"/><circle cx="28.4" cy="25.4" r=".7" fill="currentColor" stroke="none"/><circle cx="5" cy="5.4" r=".7" fill="currentColor" stroke="none"/></svg>
                 <p class="app-category">03 / SOUND</p>
                 <h3>Dynamic Engine</h3>
                 <p>マイクで拾った音に合わせて、光の輪や粒子が動きます。声や音楽の強弱を、映像として眺める実験です。</p>
@@ -282,12 +282,13 @@ const upcomingEvents = getUpcomingEvents()
                 <a class="app-article-link" href="/fragments/dynamic-engine-sound-visuals/">仕組みを読む <span aria-hidden="true">→</span></a>
               </article>
               <article class="app-entry">
-                <div class="app-mark" aria-hidden="true">◇</div>
+                <svg class="app-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M3.5 8.5 11 5.5l10 3 7.5-3v18l-7.5 3-10-3-7.5 3Z"/><path d="M11 5.5v18M21 8.5v18"/><circle cx="7.4" cy="13.4" r="1.9" fill="currentColor" stroke="none"/><circle cx="15.8" cy="17.2" r="2.8" fill="currentColor" stroke="none"/><circle cx="24.6" cy="12.4" r="1.4" fill="currentColor" stroke="none"/><circle cx="24" cy="20.2" r="1" fill="currentColor" stroke="none"/><circle cx="7.8" cy="20.6" r="1" fill="currentColor" stroke="none"/></svg>
                 <p class="app-category">04 / CIVIC</p>
                 <h3>全国シビックテック団体マップ</h3>
                 <p>全国280のシビックテック団体と、各地のイベントを地図とカレンダーで。近くの団体や、次に参加できる場を探せます。</p>
                 <p class="app-hint">団体とイベントは2026年12月時点の情報です。</p>
                 <a href="https://otkzh.github.io/civic-tech-japan-map/">団体マップを見る <span aria-hidden="true">↗</span></a>
+                <a class="app-article-link" href="/fragments/civic-tech-japan-map/">つくった記録を読む <span aria-hidden="true">→</span></a>
               </article>
             </div>
           </section>
@@ -868,7 +869,19 @@ const upcomingEvents = getUpcomingEvents()
         clamp(5rem, 20vw, 5.8rem);
       border: 1px solid rgba(17, 19, 24, 0.18);
       border-radius: 10px;
+      /* 角の飾り（L字の線）。背景として描くと、面の中身をスクロールしても
+         角に留まる（疑似要素の絶対配置だと中身と一緒に動いてしまう） */
+      --card-corners:
+        linear-gradient(var(--ink), var(--ink)) left 10px top 10px / 16px 1px
+          no-repeat,
+        linear-gradient(var(--ink), var(--ink)) left 10px top 10px / 1px 16px
+          no-repeat,
+        linear-gradient(var(--ink), var(--ink)) right 10px bottom 10px / 16px
+          1px no-repeat,
+        linear-gradient(var(--ink), var(--ink)) right 10px bottom 10px / 1px
+          16px no-repeat;
       background:
+        var(--card-corners),
         radial-gradient(
           circle at var(--light-x) var(--light-y),
           rgba(255, 255, 255, 0.8),
@@ -946,29 +959,6 @@ const upcomingEvents = getUpcomingEvents()
     .business-card[data-posture='sideways'] .card-face-header {
       color: var(--blue);
       letter-spacing: 0.18em;
-    }
-
-    .card-face::before,
-    .card-face::after {
-      position: absolute;
-      width: 16px;
-      height: 16px;
-      content: '';
-      pointer-events: none;
-    }
-
-    .card-face::before {
-      top: 10px;
-      left: 10px;
-      border-top: 1px solid var(--ink);
-      border-left: 1px solid var(--ink);
-    }
-
-    .card-face::after {
-      right: 10px;
-      bottom: 10px;
-      border-right: 1px solid var(--ink);
-      border-bottom: 1px solid var(--ink);
     }
 
     .mobile-identity {
@@ -1807,13 +1797,13 @@ const upcomingEvents = getUpcomingEvents()
       transition: none;
     }
   }
-  .card-apps { overflow-y: auto; scrollbar-width: none; background: #f3f5ff; }
+  .card-apps { overflow-y: auto; scrollbar-width: none; background: var(--card-corners), #f3f5ff; }
   .apps-intro { margin: 1.25rem 0; }
   .apps-intro h2 { margin: 0.2rem 0 0.65rem; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.2; }
   .apps-intro > p:last-child { margin: 0; font-size: 1rem; line-height: 1.8; }
   .apps-list { display: grid; gap: 1.2rem; }
   .app-entry { position: relative; padding: 1.1rem; border: 1px solid #c0c8e4; border-top: 3px solid var(--blue); border-radius: 6px; background: #fff; }
-  .app-mark { position: absolute; top: 0.5rem; right: 1rem; color: var(--blue); font-size: 2rem; line-height: 1; }
+  .app-mark { position: absolute; top: 0.75rem; right: 1rem; width: 2.25rem; height: 2.25rem; color: var(--blue); fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
   .app-category { margin: 0 0 0.4rem; color: #3650b0; font-family: 'Space Grotesk', sans-serif; font-size: 0.875rem; font-weight: 700; }
   .app-entry h3 { margin: 0 0 0.65rem; font-family: 'Space Grotesk', sans-serif; font-size: 1.25rem; }
   .app-entry > p { line-height: 1.75; }

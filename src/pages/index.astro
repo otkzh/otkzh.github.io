@@ -37,19 +37,29 @@ const upcomingEvents = getUpcomingEvents()
             </div>
 
             <div class="mobile-statement">
-              <p>
-                地図をつくったり、<br />データを活かしたり、<br
-                />ゆんたくしたり。
-              </p>
+              <p>地図と猫と、<br />さいたまとコザ。</p>
               <span>まちのことを、みんなで<br />ちょっとおもしろく。</span>
               <a class="activity-invitation" href="/?card=activity">こんなことをしています</a>
+              <div class="neotora neotora-rule" aria-hidden="true">
+                <img
+                  class="neotora-still"
+                  src="/neotora/neotora-still.webp"
+                  alt=""
+                  width="612"
+                  height="670"
+                  decoding="async"
+                  style="--neo-w: 0.935; --neo-h: 1.024"
+                />
+                <video class="neotora-clip" data-stage="rule" muted playsinline preload="none"></video>
+                <video class="neotora-clip" data-stage="rule" muted playsinline preload="none"></video>
+              </div>
             </div>
 
             <div class="mobile-role">
-              <span>Open Data / OpenStreetMap / CoderDojo</span>
+              <span>Civic Tech / OpenStreetMap / Open Data</span>
               <strong>シビックテックさいたま 共同代表</strong>
               <strong>Web Engineer</strong>
-              <span>Podcast「シビックテック井戸端キャスト」</span>
+              <span>OpenStreetMap Foundation Japan 正会員</span>
             </div>
 
           </section>
@@ -102,12 +112,39 @@ const upcomingEvents = getUpcomingEvents()
             <div class="activity-groups" aria-labelledby="activity-history-title">
               <header class="activity-history-intro">
                 <p class="activity-kicker">ACTIVITY SUMMARY</p>
-                <h3 id="activity-history-title">これまでの活動</h3>
+                <h3 id="activity-history-title">こんなことをしています</h3>
+                <p>地図をつくったり、データを活かしたり、ゆんたくしたり。<br />2027年、沖縄へ移住予定。地域を歩く。人とつながる。いっしょにやる。</p>
               </header>
               <article class="activity-group">
-                <header><span>01</span><h3>地図とオープンデータ</h3></header>
+                <header>
+                  <span>01</span><h3>シビックテックさいたま</h3>
+                </header>
                 <p>
-                  まちを歩いて地図をつくり、地域のデータを使いやすく。
+                  地域課題をテクノロジーで。「こうなったらいいな」を、勉強会やデジタル相談室で形に。
+                </p>
+                <div class="activity-links">
+                  <a
+                    href="https://www.civictechsaitama.com/"
+                    target="_blank"
+                    rel="noreferrer">シビックテックさいたま ↗</a
+                  >
+                  <a
+                    href="https://www.code4saitama.org/"
+                    target="_blank"
+                    rel="noreferrer">Code for SAITAMA ↗</a
+                  >
+                  <a
+                    href="https://code4cat.org/"
+                    target="_blank"
+                    rel="noreferrer">Code for CAT ↗</a
+                  >
+                </div>
+              </article>
+
+              <article class="activity-group">
+                <header><span>02</span><h3>OpenStreetMapとオープンデータ</h3></header>
+                <p>
+                  まちを歩いて地図をつくり、地域のデータを使いやすく。OpenStreetMap Foundation Japanの正会員です。
                 </p>
                 <div class="activity-links">
                   <a
@@ -115,32 +152,20 @@ const upcomingEvents = getUpcomingEvents()
                     target="_blank"
                     rel="noreferrer">OpenStreetMap ↗</a
                   >
+                  <a
+                    href="https://www.osmf.jp/"
+                    target="_blank"
+                    rel="noreferrer">OSMFJ ↗</a
+                  >
                 </div>
               </article>
 
               <article class="activity-group">
-                <header>
-                  <span>02</span><h3>シビックテックと場づくり</h3>
-                </header>
+                <header><span>03</span><h3>りっかRIKA / サイエンスカフェKOZA</h3></header>
                 <p>
-                  地域の「こうなったらいいな」を、勉強会や相談室で形に。沖縄・コザのりっかRIKAでは、科学を楽しむ場づくりとWebのお手伝い。
+                  沖縄市・銀天街で、科学を楽しむ場づくりとWebのお手伝い。
                 </p>
                 <div class="activity-links">
-                  <a
-                    href="https://www.code4saitama.org/"
-                    target="_blank"
-                    rel="noreferrer">Code for SAITAMA ↗</a
-                  >
-                  <a
-                    href="https://www.civictechsaitama.com/"
-                    target="_blank"
-                    rel="noreferrer">シビックテックさいたま ↗</a
-                  >
-                  <a
-                    href="https://code4cat.org/"
-                    target="_blank"
-                    rel="noreferrer">Code for CAT ↗</a
-                  >
                   <a
                     href="https://sciencecafekoza.com/りっかrikaメンバー/"
                     target="_blank"
@@ -150,7 +175,40 @@ const upcomingEvents = getUpcomingEvents()
               </article>
 
               <article class="activity-group">
-                <header><span>03</span><h3>学びとものづくり</h3></header>
+                <header><span>04</span><h3>Podcastでおしゃべり</h3></header>
+                <p>
+                  地域のことや日々の活動、シビックテックの話題を、井戸端会議のようにゆるく。番組はUDC2021で銅賞。
+                </p>
+                <div class="activity-links">
+                  <a
+                    href="https://idobatacast.com/"
+                    target="_blank"
+                    rel="noreferrer">シビックテック井戸端キャスト ↗</a
+                  >
+                  <a
+                    href="https://urbandata-challenge.jp/?p=3942"
+                    target="_blank"
+                    rel="noreferrer">UDC2021審査結果 ↗</a
+                  >
+                </div>
+              </article>
+
+              <article class="activity-group">
+                <header><span>05</span><h3>路上観察とフィールドレコーディング</h3></header>
+                <p>
+                  街を歩いて、見つけたものや聞こえた音を記録する。さいたまとコザで。
+                </p>
+                <div class="activity-links">
+                  <a
+                    href="https://fieldrecording-saitama.github.io/"
+                    target="_blank"
+                    rel="noreferrer">フィールドレコーディングクラブさいたま ↗</a
+                  >
+                </div>
+              </article>
+
+              <article class="activity-group">
+                <header><span>06</span><h3>学びとものづくり</h3></header>
                 <p>
                   CoderDojoでのサポート、大学の授業、Raspberry Piの本づくり。
                 </p>
@@ -169,31 +227,17 @@ const upcomingEvents = getUpcomingEvents()
               </article>
 
               <article class="activity-group">
-                <header><span>04</span><h3>映画・アートとまち</h3></header>
+                <header><span>07</span><h3>映画・アートとまち</h3></header>
                 <p>
                   岩槻映画祭の運営・広報、芸術祭の記録づくり。KATTEでは、まち歩きやアートを楽しむ活動にも参加。
                 </p>
                 <div class="activity-links">
+                  <a
+                    href="https://www.iwatsuki-film.com/"
+                    target="_blank"
+                    rel="noreferrer">岩槻映画祭 ↗</a
+                  >
                   <a href="https://katte-lab.org/" target="_blank" rel="noreferrer">KATTE ↗</a>
-                </div>
-              </article>
-
-              <article class="activity-group">
-                <header><span>05</span><h3>Podcastでおしゃべり</h3></header>
-                <p>
-                  地域のことや日々の活動を、井戸端会議のように。番組はUDC2021で銅賞。
-                </p>
-                <div class="activity-links">
-                  <a
-                    href="https://idobatacast.com/"
-                    target="_blank"
-                    rel="noreferrer">シビックテック井戸端キャスト ↗</a
-                  >
-                  <a
-                    href="https://urbandata-challenge.jp/?p=3942"
-                    target="_blank"
-                    rel="noreferrer">UDC2021審査結果 ↗</a
-                  >
                 </div>
               </article>
             </div>
@@ -205,9 +249,9 @@ const upcomingEvents = getUpcomingEvents()
               <span>03 / 03</span>
             </div>
             <header class="apps-intro">
-              <p class="activity-kicker">MAP / MOTION / SOUND</p>
+              <p class="activity-kicker">MAP / MOTION / SOUND / CIVIC</p>
               <h2>つくったもの</h2>
-              <p>地図に書く。傾けて鳴らす。音を眺める。<br />AIと対話しながら、バイブコーディングでつくった3つのWebアプリ。</p>
+              <p>地図に書く。傾けて鳴らす。音を眺める。仲間を探す。<br />AIと対話しながら、バイブコーディングでつくった4つのWebアプリ。</p>
             </header>
             <div class="apps-list">
               <article class="app-entry">
@@ -237,12 +281,33 @@ const upcomingEvents = getUpcomingEvents()
                 <a href="/dynamic/">音を映像にしてみる <span aria-hidden="true">↗</span></a>
                 <a class="app-article-link" href="/fragments/dynamic-engine-sound-visuals/">仕組みを読む <span aria-hidden="true">→</span></a>
               </article>
+              <article class="app-entry">
+                <div class="app-mark" aria-hidden="true">◇</div>
+                <p class="app-category">04 / CIVIC</p>
+                <h3>全国シビックテック団体マップ</h3>
+                <p>全国280のシビックテック団体と、各地のイベントを地図とカレンダーで。近くの団体や、次に参加できる場を探せます。</p>
+                <p class="app-hint">団体とイベントは2026年12月時点の情報です。</p>
+                <a href="https://otkzh.github.io/civic-tech-japan-map/">団体マップを見る <span aria-hidden="true">↗</span></a>
+              </article>
             </div>
           </section>
 
         </div>
 
         <footer class="card-navigation">
+          <div class="neotora neotora-dock" aria-hidden="true">
+            <img
+              class="neotora-still"
+              src="/neotora/neotora-still.webp"
+              alt=""
+              width="612"
+              height="670"
+              decoding="async"
+              style="--neo-w: 0.935; --neo-h: 1.024"
+            />
+            <video class="neotora-clip" data-stage="dock" muted playsinline preload="none"></video>
+            <video class="neotora-clip" data-stage="dock" muted playsinline preload="none"></video>
+          </div>
           <div class="card-indicators" aria-hidden="true">
             <span class="is-current"></span><span></span><span></span>
           </div>
@@ -551,6 +616,146 @@ const upcomingEvents = getUpcomingEvents()
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') updateUpcomingEvents()
   })
+</script>
+
+<script>
+  // ネオトラ：表紙が見えている間だけ、5本の動画をランダムな順に再生する。
+  // 横向き・PCではフッターの上、縦向きでは肩書きの上の線にぴったり乗せる。
+  // 動画は猫の外側の余白を切り落としてあり、w・hは表示の大きさ
+  // （--neo-size に対する比）。どの動画でも猫の顔の幅がそろうようにしている。
+  // 動きを減らす設定・データセーバーでは静止画のまま。
+  const neotoraClips: { src: string; w: number; h: number }[] = [
+    { src: '/neotora/neotora-waking.mp4', w: 0.917, h: 0.904 },
+    { src: '/neotora/neotora-making.mp4', w: 0.863, h: 0.888 },
+    { src: '/neotora/neotora-level-up.mp4', w: 0.942, h: 0.892 },
+    { src: '/neotora/neotora-idle.mp4', w: 0.672, h: 0.694 },
+    { src: '/neotora/neotora-working.mp4', w: 0.88, h: 0.803 },
+  ]
+  const neotoraCard = document.querySelector<HTMLElement>('#business-card')
+  const neotoraFace = neotoraCard?.querySelector<HTMLElement>('.card-front')
+  const prefersReducedMotion = window.matchMedia(
+    '(prefers-reduced-motion: reduce)',
+  ).matches
+  const saveData = Boolean(
+    (navigator as Navigator & { connection?: { saveData?: boolean } })
+      .connection?.saveData,
+  )
+  const portraitLayout = window.matchMedia(
+    '(orientation: portrait) and (max-width: 899px)',
+  )
+
+  if (neotoraCard && neotoraFace && !prefersReducedMotion && !saveData) {
+    const videos = Array.from(
+      neotoraCard.querySelectorAll<HTMLVideoElement>('.neotora-clip'),
+    )
+    let current: HTMLVideoElement | null = null
+    let next: HTMLVideoElement | null = null
+    let lastClip = -1
+    let holdTimer = 0
+    let started = false
+
+    const anchors = Array.from(
+      neotoraCard.querySelectorAll<HTMLElement>('.neotora'),
+    )
+    const currentStage = () => (portraitLayout.matches ? 'rule' : 'dock')
+
+    const prepareNext = () => {
+      let index = Math.floor(Math.random() * neotoraClips.length)
+      if (index === lastClip) index = (index + 1) % neotoraClips.length
+      lastClip = index
+      const clip = neotoraClips[index]
+      const stage = currentStage()
+      const video = videos.find(
+        (candidate) => candidate.dataset.stage === stage && candidate !== current,
+      )
+      if (!video) return
+      video.preload = 'auto'
+      video.style.setProperty('--neo-w', String(clip.w))
+      video.style.setProperty('--neo-h', String(clip.h))
+      video.src = clip.src
+      video.load()
+      next = video
+    }
+
+    const shouldPlay = () =>
+      neotoraFace.classList.contains('is-active') &&
+      document.visibilityState === 'visible'
+
+    const showNext = () => {
+      holdTimer = 0
+      if (!shouldPlay() || !next) return
+      const incoming = next
+      const outgoing = current
+      incoming.currentTime = 0
+      incoming
+        .play()
+        .then(() => {
+          incoming.classList.add('is-visible')
+          anchors.forEach((anchor) => anchor.classList.add('is-playing'))
+          if (outgoing && outgoing !== incoming) {
+            outgoing.classList.remove('is-visible')
+          }
+          current = incoming
+          next = null
+          // フェードアウトが終わってから、次の1本を読み込む。
+          window.setTimeout(prepareNext, 600)
+        })
+        .catch(() => undefined)
+    }
+
+    const scheduleNext = () => {
+      window.clearTimeout(holdTimer)
+      // 最後のコマで少し間を置いてから、次の動きへ。
+      holdTimer = window.setTimeout(showNext, 600 + Math.random() * 2400)
+    }
+
+    const resume = () => {
+      if (!shouldPlay()) {
+        window.clearTimeout(holdTimer)
+        holdTimer = 0
+        videos.forEach((video) => video.pause())
+        return
+      }
+      if (!started) return
+      if (!current) showNext()
+      else if (current.ended) {
+        if (!holdTimer) scheduleNext()
+      } else {
+        current.play().catch(() => undefined)
+      }
+    }
+
+    const start = () => {
+      if (started) return
+      started = true
+      prepareNext()
+      showNext()
+    }
+
+    videos.forEach((video) => {
+      video.muted = true
+      video.addEventListener('ended', () => {
+        if (video === current) scheduleNext()
+      })
+    })
+
+    new MutationObserver(resume).observe(neotoraFace, {
+      attributes: true,
+      attributeFilter: ['class'],
+    })
+    document.addEventListener('visibilitychange', resume)
+    // 縦横が変わったら、新しい置き場所で次の1本を始める。
+    portraitLayout.addEventListener('change', () => {
+      if (!started) return
+      window.clearTimeout(holdTimer)
+      holdTimer = 0
+      prepareNext()
+      showNext()
+    })
+
+    if (document.readyState === 'complete') start()
+    else window.addEventListener('load', start, { once: true })
+  }
 </script>
 
 <style is:global>
@@ -1621,8 +1826,74 @@ const upcomingEvents = getUpcomingEvents()
   .business-card[data-page='apps'] .card-navigation { background: #eef1ff; }
   @media (orientation: landscape), (min-width: 900px) {
     .apps-intro { margin: 0.8rem 0 1rem; }
-    .apps-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .apps-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
     .app-entry { display: flex; flex-direction: column; }
     .app-entry a { margin-top: auto; }
+  }
+
+  /* ネオトラ：線の上にぴったり乗せる。
+     縦向き：肩書きの上の線（.mobile-role の margin-top ぶん下げる）
+     横向き・PC：フッターの上端の線
+     各動画の大きさは --neo-size × --neo-w / --neo-h（JSで動画ごとに設定） */
+  .mobile-statement { position: relative; }
+  .mobile-statement > :not(.neotora) { position: relative; z-index: 1; }
+  .neotora {
+    --neo-size: clamp(7rem, 34vw, 9.5rem);
+    position: absolute;
+    right: 0;
+    bottom: calc(-1 * clamp(1.2rem, 5vh, 2.8rem));
+    width: 0;
+    height: 0;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+  }
+  .neotora > img,
+  .neotora > video {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: calc(var(--neo-size) * var(--neo-w, 0.9));
+    height: calc(var(--neo-size) * var(--neo-h, 0.9));
+    max-width: none;
+    object-fit: fill;
+  }
+  .neotora-still { transition: opacity 500ms ease; }
+  .neotora.is-playing .neotora-still { opacity: 0; }
+  .neotora-clip { opacity: 0; transition: opacity 500ms ease; }
+  .neotora-clip.is-visible { opacity: 1; }
+  .neotora-dock { display: none; }
+  @media (max-width: 720px) and (max-height: 650px) {
+    .neotora.neotora-rule {
+      --neo-size: clamp(6rem, 27vw, 7rem);
+      bottom: -0.85rem;
+    }
+  }
+  @media (orientation: landscape), (min-width: 900px) {
+    .neotora.neotora-rule { display: none; }
+    .neotora.neotora-dock {
+      --neo-size: min(clamp(9rem, 24vw, 19rem), 55vh);
+      right: clamp(1.2rem, 4vw, 2.4rem);
+      /* フッターの上端の線（1px）を隠さない */
+      bottom: calc(100% + 1px);
+      display: block;
+      mix-blend-mode: normal;
+      transition: opacity 280ms ease;
+    }
+    /* 動画が小数点以下の位置で1px下まで描かれても、線が消えないように
+       猫の下だけ線を手前に重ねる */
+    .neotora-dock::after {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: var(--neo-size);
+      height: 1px;
+      background: var(--ink);
+      content: '';
+    }
+    .business-card[data-page]:not([data-page='profile']) .neotora-dock,
+    .business-card.is-turning .neotora-dock {
+      opacity: 0;
+      visibility: hidden;
+    }
   }
 </style>

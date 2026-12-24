@@ -24,13 +24,13 @@ export const upcomingEvents: UpcomingEvent[] = [
   {
     organizer: 'シビックテックさいたま',
     title: ['ちいさなデジタル相談室'],
-    start: '2026-12-17T18:30:00+09:00',
-    end: '2026-12-17T20:00:00+09:00',
+    start: '2027-01-14T18:30:00+09:00',
+    end: '2027-01-14T20:00:00+09:00',
     place: ['浦和パルコ9階', '参加無料・予約不要'],
-    url: 'https://www.facebook.com/events/1700514404751175/',
+    url: 'https://www.facebook.com/events/1733411104783323/',
     linkLabel: '詳細・Facebook',
     source:
-      '公式WebのNewsと告知画像 /images/261217-small-digital-consult.webp（2026-12-11確認）',
+      '公式Webのイベント一覧と告知画像 /images/270114-small-digital-consult.webp（2026-12-25確認）',
   },
   {
     organizer: 'シビックテックさいたま',
